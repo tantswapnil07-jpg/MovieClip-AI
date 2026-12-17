@@ -14,8 +14,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract Android project
-        run: unzip -o MovieClipAI_Source_Files.zip -d .
-
+        run: unzip -o MovieClipAI_Source_Files_FIXED.zip -d .
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
